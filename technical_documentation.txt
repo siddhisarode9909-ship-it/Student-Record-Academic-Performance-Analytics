@@ -1,0 +1,1 @@
+Libraries: NumPy, Pandas, Matplotlib, Seaborn, Streamlit. Input: CSV. Processing: numeric conversion, missing-value handling, duplicate removal, validation, grouping and aggregation. Outputs: cleaned CSV, student/subject summaries, charts, analysis summary and dashboard. Future work: database, login, semester comparisons and PDF reports.

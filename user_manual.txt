@@ -1,0 +1,1 @@
+Install Python 3.9+. Run pip install -r requirements.txt. Run python analysis.py for cleaning and analysis. Run streamlit run app.py for dashboard. Select a department, inspect metrics and charts, and download the student summary CSV.

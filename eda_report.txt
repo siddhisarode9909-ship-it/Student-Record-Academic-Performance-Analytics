@@ -1,0 +1,1 @@
+EDA calculates class mean/median, topper, subject averages, grade distribution, attendance average and students whose average marks are below 40. Run analysis.py to generate results.
